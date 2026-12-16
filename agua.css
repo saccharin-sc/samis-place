@@ -1,3 +1,5 @@
+/*Básico*/
+
 html {
     background-image: url(rs/images/backTrue.jpg);
     background-attachment: fixed;
@@ -16,6 +18,8 @@ html {
     font-family: "rpgMaker2k3";
     src:url("rs/rpgmaker2k3.otf")
 }
+
+/*index.html*/
 
 .principal {
     display: grid;
@@ -42,6 +46,8 @@ html {
     padding: 5px 5px 5px 5px;
     background-color: rgb(164, 179, 228);
 }
+
+/*laMar.html*/
 
 .marOrg {
     align-items: center;
@@ -73,9 +79,17 @@ html {
     background-color: rgb(164, 179, 228);
 }
 
+/*Común*/
+
+#regresor {
+    text-shadow: black 0px 0px;
+}
+
 .lista {
     text-align: left;
 }
+
+/*Footer común*/
 
 .abajo {
     position: fixed;
