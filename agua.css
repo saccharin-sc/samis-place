@@ -16,7 +16,7 @@ html {
 
 @font-face {
     font-family: "rpgMaker2k3";
-    src:url("rs/rpgmaker2k3.otf")
+    src: url("rs/rpgmaker2k3.otf")
 }
 
 /*index.html*/
@@ -73,7 +73,7 @@ html {
     text-shadow: rgb(129, 175, 220) 1px 1px;
     box-shadow: rgb(36, 54, 119) 5px 5px;
     margin: 10px 5px 10px 5px;
-    width: fit;
+    width: fit-content;
 
     padding: 5px 5px 5px 5px;
     background-color: rgb(164, 179, 228);
@@ -83,6 +83,16 @@ html {
 
 #regresor {
     text-shadow: black 0px 0px;
+}
+
+.cajaComun {
+    color: black;
+    justify-self: center;
+    text-shadow: rgb(129, 175, 220) 1px 1px;
+    width: fit-content;
+    box-shadow: rgb(36, 54, 119) 5px 5px;
+    padding: 5px 5px 5px 5px;
+    background-color: rgb(164, 179, 228);
 }
 
 .lista {
